@@ -1,0 +1,2929 @@
+project: OOBB U plates
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 136
+files:
+- file: working.3mf
+  sha256: 67c4544a119e769fd890d4e10f317622d6b06ee05ade315c61c9e86bf59a0d0f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_plate_u_10_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 11615e8ba4d2f19f7f2544035ad1f31217f68577b71201fe262e9580a1fcece5
+    objects:
+    - name: Oobb Part Plate U 10 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_plate_u_10_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 74cf4766f55339926fc3b9cd727fa20f31c8ada78da77f4eaf2d6c4980128181
+    objects:
+    - name: Oobb Part Plate U 10 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_plate_u_10_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - c1b95eac5669dfaa83ec21140834c690cf160a1fd0a92048155509a8c32cddc0
+    objects:
+    - name: Oobb Part Plate U 10 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_plate_u_10_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 117dfac268379799114cea7bf1514a8240f2b821524d990878600e7297c657da
+    objects:
+    - name: Oobb Part Plate U 10 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_plate_u_10_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - ab9cdeda59ae6528e1fcd8c8ec83e57068832940de194c45262afd03ffb43f24
+    objects:
+    - name: Oobb Part Plate U 10 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_plate_u_10_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 93243886ff7e9157b5882362085e2bacccd5facba2e9c91aa7b9445163978688
+    objects:
+    - name: Oobb Part Plate U 10 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_plate_u_10_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 46c6f6ebb40e8451dcb4ee5860258b9df34f74ff1b93c3f1c72472ca999069a8
+    objects:
+    - name: Oobb Part Plate U 10 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_plate_u_10_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 3f5814bfec17b2b3f0f30ef8fa0e5a0122f2a5ff339fd4fe14f9aa9cf6f4ace5
+    objects:
+    - name: Oobb Part Plate U 10 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_plate_u_10_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - e6a21958c518649f1710beee5cdd918a24034629f321f1dd8b0dfc40fafa816f
+    objects:
+    - name: Oobb Part Plate U 10 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_2.3mf
+  sha256: edb34297bff1080ed26572e0918e2617b4b21e3c4295b24117bfac3569c096c4
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_plate_u_10_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - aa0ca83b3ad985691a04c56d44e7af6292aa7d03d674d18ee5f274c64a1e45a0
+    objects:
+    - name: Oobb Part Plate U 10 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_plate_u_10_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - edf871c113d096882969eb66a66f6e47cdbc3e78924075ce61334788c131821d
+    objects:
+    - name: Oobb Part Plate U 10 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_plate_u_10_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 66341489f51cc6a4615d6f918040fe664b7d9b055895e548ce9a3ea600697116
+    objects:
+    - name: Oobb Part Plate U 10 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_plate_u_10_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 4a1616470a74baad7d6872b728635fe5ae2429972d9b4387058df1b1098e295d
+    objects:
+    - name: Oobb Part Plate U 10 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_plate_u_10_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - b530110aa7a13d587ffd921b4318391f19ad06d6f0d9a5a3fe93a487c55b17fa
+    objects:
+    - name: Oobb Part Plate U 10 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_plate_u_10_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 10 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - a39bca2831e155fecf827e8d8065801e13d6e3a7773c3addc7f28a5fe3d0c519
+    objects:
+    - name: Oobb Part Plate U 10 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_plate_u_10_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 10 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_10_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 314e64016f74f7fc3a31930d68c672c8897093ad610821f9ad5dad521306408a
+    objects:
+    - name: Oobb Part Plate U 10 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_plate_u_12_width_12_height_15_mm_depth
+    name: Oobb Part Plate U 12 Width 12 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_12_width_12_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - ec58a448918cc4eea18dc40e30dcb404b69d307da34d480273f50b0efd234104
+    objects:
+    - name: Oobb Part Plate U 12 Width 12 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_plate_u_12_width_12_height_3_mm_depth
+    name: Oobb Part Plate U 12 Width 12 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_12_width_12_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 303918d9a5941ab9e5c7d38de2253106d24898502843f6e99a9950f5eaabc185
+    objects:
+    - name: Oobb Part Plate U 12 Width 12 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_3.3mf
+  sha256: f17c369820ebefcf36ccb04c1ac6e5ee6edc6ddf8eb6c2ca29b18f51493b3097
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_plate_u_13_width_13_height_15_mm_depth
+    name: Oobb Part Plate U 13 Width 13 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_13_width_13_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 9bd66ec9f086a35be7bc25283e1624e52ca2adf3089889106d10bac7fa5605c2
+    objects:
+    - name: Oobb Part Plate U 13 Width 13 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_plate_u_13_width_13_height_3_mm_depth
+    name: Oobb Part Plate U 13 Width 13 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_13_width_13_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 53a6def107c9da96e9b805e1c8552bca73ba37ecc55d3f3cdf6285b9d903a316
+    objects:
+    - name: Oobb Part Plate U 13 Width 13 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_plate_u_14_width_14_height_15_mm_depth
+    name: Oobb Part Plate U 14 Width 14 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_14_width_14_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 8458579b592904e12f420657114dfd4aa9dc49b10e1aed0e1c9c0b2c712746a2
+    objects:
+    - name: Oobb Part Plate U 14 Width 14 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_plate_u_14_width_14_height_3_mm_depth
+    name: Oobb Part Plate U 14 Width 14 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_14_width_14_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 43ae6b84087bb8c3eba98d986aac979f9cce00b19291a7a673f1942013327f6b
+    objects:
+    - name: Oobb Part Plate U 14 Width 14 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_plate_u_15_width_15_height_15_mm_depth
+    name: Oobb Part Plate U 15 Width 15 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_15_width_15_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 27c56d117b0db4bdb47c5b3c0e81fdd513990cf6dd2ac1e444e5edee118c0583
+    objects:
+    - name: Oobb Part Plate U 15 Width 15 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_plate_u_15_width_15_height_3_mm_depth
+    name: Oobb Part Plate U 15 Width 15 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_15_width_15_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 76bef6095b8c5f97eefe6e3ae6dcb34036597b4ac17906f5f2a7ae18758e0d01
+    objects:
+    - name: Oobb Part Plate U 15 Width 15 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_plate_u_3_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 75d27e70cb8c331774046af743cc68a48447cb73a91d5f398e6f8aac1c38e0af
+    objects:
+    - name: Oobb Part Plate U 3 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_plate_u_3_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - ceb07bb24e1cc7e4fb087b3e8af600ebf741dba7e929aab7cfdb329222dff9b0
+    objects:
+    - name: Oobb Part Plate U 3 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_plate_u_3_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 077420afd33d0a6c59c7c783da14b9e2fee38e9d50c096750055318145bd19d0
+    objects:
+    - name: Oobb Part Plate U 3 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_4.3mf
+  sha256: e94573cdc9c7caecaf5b45f54be6333564c15b4ffc0d130c77c5a309c5586e05
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_plate_u_3_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - f843289b0dc47d02cc78f97cf9a126b315c0fcf2a9e3dc9639209bbfaa8a669c
+    objects:
+    - name: Oobb Part Plate U 3 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_plate_u_3_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 2046605eb02f9a427730862aaf5a9aa6331cee02b5155ae69ee90ac0f636d3e3
+    objects:
+    - name: Oobb Part Plate U 3 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_plate_u_3_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - a2f14636dcd6691dd99e69e56db13f364d1de95e4b4497881895454f6f59248e
+    objects:
+    - name: Oobb Part Plate U 3 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_plate_u_3_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - de4fa6383cdb6861b6b4e811ccfeee56c94b04edf46d45724985b4ff3fa488db
+    objects:
+    - name: Oobb Part Plate U 3 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_plate_u_3_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 81a3d4b3a665a5938c37797e326a862cc8cbfcf3ba752535264af867ffa3fff6
+    objects:
+    - name: Oobb Part Plate U 3 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_plate_u_3_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 48af97cea80bf3a5f616039684818317c95149366206c7bb6ea45079d9a51609
+    objects:
+    - name: Oobb Part Plate U 3 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_plate_u_3_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 743562c83c56df3358a107234741b78c3cbbab4a77b1e14dd6baf476944c5adc
+    objects:
+    - name: Oobb Part Plate U 3 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_plate_u_3_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 504b6c6728365b673474143a6f04ff9abc475f3084ca884af664e6e45826b1e9
+    objects:
+    - name: Oobb Part Plate U 3 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_plate_u_3_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 318168f9d7e502452f8613b1eb0c8d36f32a2d3fa71a7f677a8892665c63e0b5
+    objects:
+    - name: Oobb Part Plate U 3 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_5.3mf
+  sha256: 5c9d4cd7801927ad11fe61970d3a9ce7c4c3b25e47f9ece01bfb39da9a3924f9
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_plate_u_3_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 6483c67bcb4734d8a6557151b5ecbc52628f4e527dc2f911cfb3d543a59bc5d0
+    objects:
+    - name: Oobb Part Plate U 3 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_plate_u_3_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 11636f5df5ef40397aadbcb841dcb45ea83b0c720daf1fed25110388fec3443e
+    objects:
+    - name: Oobb Part Plate U 3 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_plate_u_3_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 3 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 4e9f504d65c44dafc935a5656992a5ae2b03b34a9a7f46e6923c799bfd2d696b
+    objects:
+    - name: Oobb Part Plate U 3 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_plate_u_3_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 3 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_3_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 5613e76daa773c1ef7e937bf98a87624582eaa4dbdc41fb5aa27b4b7c3b2ba63
+    objects:
+    - name: Oobb Part Plate U 3 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_plate_u_4_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 5aa5c773764445999ed79df3158adb247febb7a29d556aa0c1b23de75e8c1a3a
+    objects:
+    - name: Oobb Part Plate U 4 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_plate_u_4_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 1f03758f293206be930cc7b3c83f8569115dbffda6390b1b114de8ec5fba5ea0
+    objects:
+    - name: Oobb Part Plate U 4 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_plate_u_4_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - a43312e6c89aa52e72ce4920eb6b2c921305d707d73c706786a262dc250afba6
+    objects:
+    - name: Oobb Part Plate U 4 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_plate_u_4_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - b02d60c687567690700a66d761f20f283fc645146900d20c09f77183495dc6b0
+    objects:
+    - name: Oobb Part Plate U 4 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_plate_u_4_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 88868eae09badf913c4487646ba7552592088cf640d7a2800a5cb720cd8bcba9
+    objects:
+    - name: Oobb Part Plate U 4 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_6.3mf
+  sha256: 0524797c4e11cf8af63fab61e4a766e83c77fa3a47f7b21ce91eee0f2f1efc0c
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_plate_u_4_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 8f302db35d410221d72317435d1aa5478addf0c03036c35f50b1d3657faa506c
+    objects:
+    - name: Oobb Part Plate U 4 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_plate_u_4_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - a77c6a7bd9e59c277cf3abd260063bf605b787950abf0b5b18aee97b9cb5c14d
+    objects:
+    - name: Oobb Part Plate U 4 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_plate_u_4_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 958a9b42f41a221d82d57020ca7f014c527fa8464dc676b0e2bf114433fbbf38
+    objects:
+    - name: Oobb Part Plate U 4 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_plate_u_4_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 91b4db2401650002f93b2f15419211dbd7376df25095652d1701afa85ea44c85
+    objects:
+    - name: Oobb Part Plate U 4 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_plate_u_4_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 024c0c671a78cc33d00e6e6e288dbebc67576fc2369249938042555850af8151
+    objects:
+    - name: Oobb Part Plate U 4 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_plate_u_4_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - f751515a9e81b9c47163c53d0e462f26dbaf58120b824226bbac46f556994be4
+    objects:
+    - name: Oobb Part Plate U 4 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_plate_u_4_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 1e601b1a02eec12ab121b2ad59a8a9cea25d7b13e35a14315610c9af7d2e6a8c
+    objects:
+    - name: Oobb Part Plate U 4 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_plate_u_4_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - ed7b789e6dd900794c44acb0cc3ba55ae95a98fa2022c7500bc5e5d8d9bb50be
+    objects:
+    - name: Oobb Part Plate U 4 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_plate_u_4_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - bebb1d9441a6e9f0c413f79125e8b391da1b08befa6d12e7ff3533020d147254
+    objects:
+    - name: Oobb Part Plate U 4 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_7.3mf
+  sha256: 445e4389404a901036c3476d0ba4347a2f8816f78ca89e098b823567dad12272
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_plate_u_4_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 4 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - cf15eb695f255e9ea2e5c81671dac3aa38d57f8f8e14cd651723ec05d2b0b51c
+    objects:
+    - name: Oobb Part Plate U 4 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_plate_u_4_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 4 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_4_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 6d415146d54d0505a57bc264a58e53ac0555b12f47c75c64c1a8bc8433ea5f7c
+    objects:
+    - name: Oobb Part Plate U 4 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_plate_u_5_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - fd8753f9b11bb7f25d376685b0a1bd4b14ade40188a4e86ed906e86f2d968b6a
+    objects:
+    - name: Oobb Part Plate U 5 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: oobb_part_plate_u_5_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 014afe6ddd5ebdf48f1cc3ea0bad416d64f5b4b09e756ad57caa9009894f64ac
+    objects:
+    - name: Oobb Part Plate U 5 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: oobb_part_plate_u_5_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - a48c572d5ec11dee32df14c3cd8fdc784ad78edcddf8bd14d68ae978fdad08d9
+    objects:
+    - name: Oobb Part Plate U 5 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: oobb_part_plate_u_5_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - ea651eb3bb8c4a55b2a7fa98b8bc3ced5807287097a628874c61936840011e15
+    objects:
+    - name: Oobb Part Plate U 5 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: oobb_part_plate_u_5_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 86f23100706b2d047c231feec07739f8b9003d7d88375998953abd902d920f15
+    objects:
+    - name: Oobb Part Plate U 5 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: oobb_part_plate_u_5_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 238133479c2c0edd37f78cc679aecdcc00b17d9b59f712f96a9055e91ba5d621
+    objects:
+    - name: Oobb Part Plate U 5 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: oobb_part_plate_u_5_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 631111f9206eac2eaf33e96cb93133c7ced20d91797e6e75b92cba6d49abe25f
+    objects:
+    - name: Oobb Part Plate U 5 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_8.3mf
+  sha256: f7a03f00c753c6c5a450343942abd2fb443e79f5b2cbe3c1f51767d241e18d0f
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: oobb_part_plate_u_5_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 76e74fb4adbaa49225fe254d25ff2be13548f068dfc6aae6547dc2b724216d47
+    objects:
+    - name: Oobb Part Plate U 5 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: oobb_part_plate_u_5_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - ad68e9c635abbc2766c70e5f454d60ffaf7e80d1759c2d9cca5c4c1ab7692e25
+    objects:
+    - name: Oobb Part Plate U 5 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: oobb_part_plate_u_5_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 0f3f7f74444dc45aa4c4b9b6c1fd3025923b19c702d79255d991a43b29ba7ba9
+    objects:
+    - name: Oobb Part Plate U 5 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: oobb_part_plate_u_5_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - f0c02f65ef7708998625b14f4d5fb39114a9a30bbe632d2f3b9920f07b8f4fe4
+    objects:
+    - name: Oobb Part Plate U 5 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: oobb_part_plate_u_5_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - a6a4c30bd630b502716d36a7fd607354c42a95770076784a44a1ac3df3dfc239
+    objects:
+    - name: Oobb Part Plate U 5 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 69
+    part_id: oobb_part_plate_u_5_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - a5e8195a8173956e535c0da1bb8eee088e7013810bc27a5dd16d864470116c69
+    objects:
+    - name: Oobb Part Plate U 5 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 70
+    part_id: oobb_part_plate_u_5_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 32ffda4f6d1f80c8221081ab5f79df807e12568e37eafbda22167dfd945429bb
+    objects:
+    - name: Oobb Part Plate U 5 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 71
+    part_id: oobb_part_plate_u_5_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 5 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - c5a11304aaa64377aa086bc8b7c4ccf178e813a206954b31f360dbc163430eb3
+    objects:
+    - name: Oobb Part Plate U 5 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 72
+    part_id: oobb_part_plate_u_5_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 5 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_5_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - a995a2e198768bb3cc2c035502acfab8f0edbc432e7f9c3b8f8d0ff318cd2e05
+    objects:
+    - name: Oobb Part Plate U 5 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_9.3mf
+  sha256: 85bb42dd50da13279d2e7dbcfc5eaad1921a37621cc77c91cf9d3fab1aafe2e9
+  plates:
+  - plate: 1
+    catalogue_plate: 73
+    part_id: oobb_part_plate_u_6_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 4cf40aa0c291d1e4f5e2525f6ff5ff5a09f4da9a00911857f6d1745724fbefdd
+    objects:
+    - name: Oobb Part Plate U 6 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 74
+    part_id: oobb_part_plate_u_6_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 84897961485ab68ea110cbc958bb5c0061fffd9c8fe0da612d77b8fa2c437c7e
+    objects:
+    - name: Oobb Part Plate U 6 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 75
+    part_id: oobb_part_plate_u_6_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 077cd7d31ac6bfbd83fc1e69171be5ecea2c04134047de80f4eae7bc45e6c93c
+    objects:
+    - name: Oobb Part Plate U 6 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 76
+    part_id: oobb_part_plate_u_6_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - cbd946fd1c97ac0f23c0bd72357592e9cddc2e7e83c0c7a8190d796b5d15dc52
+    objects:
+    - name: Oobb Part Plate U 6 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 77
+    part_id: oobb_part_plate_u_6_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - f85017bf492cff61c8a2bdbfb56049b9927d902bc2c085329d6538d1ee279b73
+    objects:
+    - name: Oobb Part Plate U 6 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 78
+    part_id: oobb_part_plate_u_6_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - a1e97cb4b1c6e95545744caf28e37e7f4fbc2b3b1d669a7f6217b531e639d913
+    objects:
+    - name: Oobb Part Plate U 6 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 79
+    part_id: oobb_part_plate_u_6_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - dafd253141b20b0eb297c33dbd1ad9e5bbd788aeecd335281be11387b43b455c
+    objects:
+    - name: Oobb Part Plate U 6 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 80
+    part_id: oobb_part_plate_u_6_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 6650dd50cda49e4187ec1adf79982b2202d0d5cb45c23dab5ad82c509a19b120
+    objects:
+    - name: Oobb Part Plate U 6 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 81
+    part_id: oobb_part_plate_u_6_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 65f208e1c568bd776e78733f2ef5de22101293f142c0e6161bae93db80dde1c0
+    objects:
+    - name: Oobb Part Plate U 6 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_10.3mf
+  sha256: 6198ca3cfe101aab1cd3e3a431dd2b549c4b5e874ada96dc95a5d59cd1d8d8f3
+  plates:
+  - plate: 1
+    catalogue_plate: 82
+    part_id: oobb_part_plate_u_6_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - b46aaaa1aecdd687c73cc56fb2c04ada5eee36751269bbb6f0a847d6a67ae6a1
+    objects:
+    - name: Oobb Part Plate U 6 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 83
+    part_id: oobb_part_plate_u_6_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 537d1fe7403efd2343e66c4ca390b0dba5122dab4e5ac60e6b5c6267f3eaa68f
+    objects:
+    - name: Oobb Part Plate U 6 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 84
+    part_id: oobb_part_plate_u_6_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - d0edddcab7db04734b11372d3c0463bc77e58143f04e8141d706c2ce7f320f12
+    objects:
+    - name: Oobb Part Plate U 6 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 85
+    part_id: oobb_part_plate_u_6_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 60cbe5c9c8ac573147a0839d59c20695e1b095c36f157c67b591ba5c529e5f21
+    objects:
+    - name: Oobb Part Plate U 6 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 86
+    part_id: oobb_part_plate_u_6_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - f4b9f96cd51d5f62f6f4b50c92e26fc0c72667e3a00f9d90ec5322f12e5b9ed1
+    objects:
+    - name: Oobb Part Plate U 6 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 87
+    part_id: oobb_part_plate_u_6_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 6 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 2f748ca577e1c080038dade33cabf2e5ba98d45d934882f0e27355989d0bfb92
+    objects:
+    - name: Oobb Part Plate U 6 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 88
+    part_id: oobb_part_plate_u_6_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 6 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_6_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - f490f962234bb7eda1cc83524cc0af3110fa7f028a73719e4722c83534a29589
+    objects:
+    - name: Oobb Part Plate U 6 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 89
+    part_id: oobb_part_plate_u_7_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 4e59e778758cc63efd9488547ddb66f607e033889df072a64db82141158e1c89
+    objects:
+    - name: Oobb Part Plate U 7 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 90
+    part_id: oobb_part_plate_u_7_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 66f18287fb51c7b7b48d29103f5033bb79b762e6a0cd0d801c6672213f65d62c
+    objects:
+    - name: Oobb Part Plate U 7 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_11.3mf
+  sha256: 20dbee566c3fa85a3d346887950984eb88c6144456939dab54f6a541a0b2a3ab
+  plates:
+  - plate: 1
+    catalogue_plate: 91
+    part_id: oobb_part_plate_u_7_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 99cdf10a2c0eea78bb21ea124f5a186dab68fe532209fb51d57cdd2dc9ace654
+    objects:
+    - name: Oobb Part Plate U 7 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 92
+    part_id: oobb_part_plate_u_7_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 9e2d77ed02855aad1d2487c0e0b3116382ca347d0cef179e33784cedf8891b88
+    objects:
+    - name: Oobb Part Plate U 7 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 93
+    part_id: oobb_part_plate_u_7_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - d33ecf8bcf2ee4ee1e33c47b5848fda2517f833b23bbceee1c8b77e136b57664
+    objects:
+    - name: Oobb Part Plate U 7 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 94
+    part_id: oobb_part_plate_u_7_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - b55c9eb218b1b8ece0fa08be5dc32d3191604ebded66bc19a10bf20c56478954
+    objects:
+    - name: Oobb Part Plate U 7 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 95
+    part_id: oobb_part_plate_u_7_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 40fa948c390d49599dfb3cc1f18ec0ca12d99f91f5fca6de43e58e8511e60e9a
+    objects:
+    - name: Oobb Part Plate U 7 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 96
+    part_id: oobb_part_plate_u_7_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - b0139647d71d125869a1e3a9741547988d557691c04063f34ed5a510ac205509
+    objects:
+    - name: Oobb Part Plate U 7 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 97
+    part_id: oobb_part_plate_u_7_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - f9d2ba7d641537e1dc544ecaf7e3008ac0d065fec799fc99b5ac1ded6d4cbcad
+    objects:
+    - name: Oobb Part Plate U 7 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 98
+    part_id: oobb_part_plate_u_7_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 1853449a6f88fcd8fd288467a18dd3fed39733556fbbb5d1014bd40c18dd4ee8
+    objects:
+    - name: Oobb Part Plate U 7 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 99
+    part_id: oobb_part_plate_u_7_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 8b30267ce61e8b26f51c6cc9fddf9ed43ff7240e558fc2ace095ccf27e62cf3b
+    objects:
+    - name: Oobb Part Plate U 7 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_12.3mf
+  sha256: 31b1f9612b583ef0bd80eb040b81a8c7d724ff37eb9a623ce3f294a80a954063
+  plates:
+  - plate: 1
+    catalogue_plate: 100
+    part_id: oobb_part_plate_u_7_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 6fa97b0054aea2464025c4aee50bc5184777f2969fe6522042103ad0ec4c5889
+    objects:
+    - name: Oobb Part Plate U 7 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 101
+    part_id: oobb_part_plate_u_7_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 04e2f9c7b7bd7b1b76039275f921be24c9236f90caa344164a746ce587c68f28
+    objects:
+    - name: Oobb Part Plate U 7 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 102
+    part_id: oobb_part_plate_u_7_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - ccbfaaf831f35ccd4198dfef0bac5a7d9ab02362c81fd1c6b761e7cd9707e50b
+    objects:
+    - name: Oobb Part Plate U 7 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 103
+    part_id: oobb_part_plate_u_7_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 7 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - e13586489ca10ad908e56c9ebccbf4fd061606e7689f5fddb80db43164334e3e
+    objects:
+    - name: Oobb Part Plate U 7 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 104
+    part_id: oobb_part_plate_u_7_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 7 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_7_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - f9249f43f8031bd679e40506b9f45f49066273ae4605bbe4fba659ff8abfcc81
+    objects:
+    - name: Oobb Part Plate U 7 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 105
+    part_id: oobb_part_plate_u_8_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - ec5c089c6b2ed4cf423887db615f0d5b109a35910cea1da3d6f0cbecc61e4534
+    objects:
+    - name: Oobb Part Plate U 8 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 106
+    part_id: oobb_part_plate_u_8_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - bbcd6e6a0b5b062854b8ab0be0084ea37fe509b580b14aedfebc0d3bee46a20f
+    objects:
+    - name: Oobb Part Plate U 8 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 107
+    part_id: oobb_part_plate_u_8_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 75686f910266a70fc9e187c9de0f001c1cbdd99bf099e99f16a9bb44a6ef1caa
+    objects:
+    - name: Oobb Part Plate U 8 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 108
+    part_id: oobb_part_plate_u_8_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - a0d27e236cb3acb274a4d772ffa8186b03815361fd6ba643ecf450532b5280ef
+    objects:
+    - name: Oobb Part Plate U 8 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_13.3mf
+  sha256: 53fe2604112b646e9a53fb93608af2a019548ad556af99c155449594bab1256e
+  plates:
+  - plate: 1
+    catalogue_plate: 109
+    part_id: oobb_part_plate_u_8_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 6cd3f72913e2d34e61b2cacf3e8b7df98538a2b958ad36fff5f00942fc86cff8
+    objects:
+    - name: Oobb Part Plate U 8 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 110
+    part_id: oobb_part_plate_u_8_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 2a75b0eb1e1d27dd5f33cd41cb986d83596885e9dca6dc4ca5256784ee56a412
+    objects:
+    - name: Oobb Part Plate U 8 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 111
+    part_id: oobb_part_plate_u_8_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 4289afef1c1a9a839c58ccd3dff94cc25c877d3e867f80f61bf88b562ad1f31f
+    objects:
+    - name: Oobb Part Plate U 8 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 112
+    part_id: oobb_part_plate_u_8_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 1230d8c5ad4d40bc8344b7b831eec6db523c69da9c6c36e81f3c63f20113928b
+    objects:
+    - name: Oobb Part Plate U 8 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 113
+    part_id: oobb_part_plate_u_8_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - ded8a429a3f17e3541b3ede2e474ea8e68131ad8f2edffabe73a8ab882c96bab
+    objects:
+    - name: Oobb Part Plate U 8 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 114
+    part_id: oobb_part_plate_u_8_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - b5977b411e8b532f9439b8d26cd1ae88485195db5fdeb9afeac2ca687c71b388
+    objects:
+    - name: Oobb Part Plate U 8 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 115
+    part_id: oobb_part_plate_u_8_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - daf71de6a6bafa3e266df519dcfd8c46066ee087cec1741793d701b0ade80661
+    objects:
+    - name: Oobb Part Plate U 8 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 116
+    part_id: oobb_part_plate_u_8_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 84f6c0bf1d50f101fc337fc1bc6d57c8da1fde213b211623d1e4bd430ee20353
+    objects:
+    - name: Oobb Part Plate U 8 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 117
+    part_id: oobb_part_plate_u_8_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 69cc3cbab0846b77b45725876294c4382cc322ac3ba7cfeeef18be027a307fd8
+    objects:
+    - name: Oobb Part Plate U 8 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_14.3mf
+  sha256: 5a1b596541b0883fb8cc8abf4d9d0cbc50238a7076ab87f142a90866c8e3aab7
+  plates:
+  - plate: 1
+    catalogue_plate: 118
+    part_id: oobb_part_plate_u_8_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 2486f3499358b86bdba0597b742d5cec6a33362cf1cbffbb68644f8839b594c7
+    objects:
+    - name: Oobb Part Plate U 8 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 119
+    part_id: oobb_part_plate_u_8_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 8 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - f0c9f67eff0ed073bb292bf4811858850c879840d51bfb4ce87dfaff4d6ff976
+    objects:
+    - name: Oobb Part Plate U 8 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 120
+    part_id: oobb_part_plate_u_8_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 8 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_8_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - d41d2da346a19f9732a3651569b735330bf716f855d1bb54b6379c81ae5bf7e5
+    objects:
+    - name: Oobb Part Plate U 8 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 121
+    part_id: oobb_part_plate_u_9_width_10_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 10 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_10_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 3d55c0009f466d6ba2cbc67a989cc5ae5bf68f6c98ecb33cdd44f571af7a94e2
+    objects:
+    - name: Oobb Part Plate U 9 Width 10 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 122
+    part_id: oobb_part_plate_u_9_width_10_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 10 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_10_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 61753ad5782f51e9a2fe0b5375142898faf2c70199b23959094c747c10cd90a1
+    objects:
+    - name: Oobb Part Plate U 9 Width 10 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 123
+    part_id: oobb_part_plate_u_9_width_3_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 3 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_3_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 606979f5e3f427b71d6a81e9afcb5be0c5dfc7457c8cb068a3473ad186f4fdcd
+    objects:
+    - name: Oobb Part Plate U 9 Width 3 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 124
+    part_id: oobb_part_plate_u_9_width_3_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 3 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_3_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 13da5787b84d68ce46ccda97573bbdb54c90a91aeae2fff1c2522046625bc969
+    objects:
+    - name: Oobb Part Plate U 9 Width 3 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 125
+    part_id: oobb_part_plate_u_9_width_4_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 4 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_4_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 1eb22af1ea710f6e6e0f37e44f82fb7bf22cb5d0f4ce1050e18e9367b834f504
+    objects:
+    - name: Oobb Part Plate U 9 Width 4 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 126
+    part_id: oobb_part_plate_u_9_width_4_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 4 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_4_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 90b455fe32bd71b82900ca629323dc51b733bbb74f60e0c38fc9e35d16b38a34
+    objects:
+    - name: Oobb Part Plate U 9 Width 4 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_15.3mf
+  sha256: 593acb4856d1c48c4f3f5875708918d0207fc6d8c28445eb67ad4b32fdf9fa7d
+  plates:
+  - plate: 1
+    catalogue_plate: 127
+    part_id: oobb_part_plate_u_9_width_5_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 5 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_5_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 1af4fa9510b14e87a56f3ba09f90441d111cac54230a5cbb944fe6f4544004e2
+    objects:
+    - name: Oobb Part Plate U 9 Width 5 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 2
+    catalogue_plate: 128
+    part_id: oobb_part_plate_u_9_width_5_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 5 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_5_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 7737d46319572c99b923f526b011bda2913f9d8cb65b2806801da9ac31b12270
+    objects:
+    - name: Oobb Part Plate U 9 Width 5 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 3
+    catalogue_plate: 129
+    part_id: oobb_part_plate_u_9_width_6_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 6 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_6_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 099332a1507506178ee2e8152154befdb719a9bbf12985564772daf8c29ece86
+    objects:
+    - name: Oobb Part Plate U 9 Width 6 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 4
+    catalogue_plate: 130
+    part_id: oobb_part_plate_u_9_width_6_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 6 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_6_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 34890986edc267c6ff8833115ab9c47b8dd88945ecba25eccf6c471ebd57ec53
+    objects:
+    - name: Oobb Part Plate U 9 Width 6 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 5
+    catalogue_plate: 131
+    part_id: oobb_part_plate_u_9_width_7_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 7 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_7_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 763813f20d0fca80b962383a1e4abab5f3241d68f9ffe86bc38c1c6c6362108a
+    objects:
+    - name: Oobb Part Plate U 9 Width 7 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 6
+    catalogue_plate: 132
+    part_id: oobb_part_plate_u_9_width_7_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 7 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_7_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 1d7f5bac35b5381603c3df91d5e430b7d6c633ef0fb392e077a94891d3aba08c
+    objects:
+    - name: Oobb Part Plate U 9 Width 7 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 7
+    catalogue_plate: 133
+    part_id: oobb_part_plate_u_9_width_8_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 8 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_8_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 42afed755dafdc25354e58f439edfd9f9a21b00684012e3a0dd9ee2910fd505a
+    objects:
+    - name: Oobb Part Plate U 9 Width 8 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 8
+    catalogue_plate: 134
+    part_id: oobb_part_plate_u_9_width_8_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 8 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_8_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - f757cda2c8ce94bb62d8fcf9bc29c9b19c55f6cb682a5256904eb2b0ea74b56a
+    objects:
+    - name: Oobb Part Plate U 9 Width 8 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+  - plate: 9
+    catalogue_plate: 135
+    part_id: oobb_part_plate_u_9_width_9_height_15_mm_depth
+    name: Oobb Part Plate U 9 Width 9 Height 15 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_9_height_15_mm_depth/3dpr.stl
+    source_sha256:
+    - 76bfd2c005654b412f6728e2d278eb5f5901ea1a3bfad2731a06a8e80b27eb0d
+    objects:
+    - name: Oobb Part Plate U 9 Width 9 Height 15 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+- file: working_16.3mf
+  sha256: 0138cb345a70ce767b821f4acc39eb31f67a7d34182b72fa00e75496ee4be198
+  plates:
+  - plate: 1
+    catalogue_plate: 136
+    part_id: oobb_part_plate_u_9_width_9_height_3_mm_depth
+    name: Oobb Part Plate U 9 Width 9 Height 3 Mm Depth
+    source_stls:
+    - parts/oobb_part_plate_u_9_width_9_height_3_mm_depth/3dpr.stl
+    source_sha256:
+    - 8d98b811bfa0d92b515b58f4e9853ebd273b2c7a19d636434c695ab64ea3d2b4
+    objects:
+    - name: Oobb Part Plate U 9 Width 9 Height 3 Mm Depth
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+makerworld:
+  design_type: Original
+  model_name: OOBB U plates
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB U plates · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB U plates · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB U plates · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB U plates · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB U plates · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB U plates · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB U plates · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB U plates · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_9.3mf
+    name: OOBB U plates · 73–81
+    description: Catalogue plates 73–81. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_10.3mf
+    name: OOBB U plates · 82–90
+    description: Catalogue plates 82–90. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_11.3mf
+    name: OOBB U plates · 91–99
+    description: Catalogue plates 91–99. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_12.3mf
+    name: OOBB U plates · 100–108
+    description: Catalogue plates 100–108. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_13.3mf
+    name: OOBB U plates · 109–117
+    description: Catalogue plates 109–117. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_14.3mf
+    name: OOBB U plates · 118–126
+    description: Catalogue plates 118–126. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_15.3mf
+    name: OOBB U plates · 127–135
+    description: Catalogue plates 127–135. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_16.3mf
+    name: OOBB U plates · 136
+    description: Catalogue plate 136. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Parametric OOBB U-shaped mounting plates in the available width, height
+  and depth combinations.
+slice_validation:
+- file: working.3mf
+  sha256: 67c4544a119e769fd890d4e10f317622d6b06ee05ade315c61c9e86bf59a0d0f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6571521
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1366731
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3395132
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 728072
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3871187
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 823351
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4502345
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 948926
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4778094
+    warnings: ''
+- file: working_2.3mf
+  sha256: edb34297bff1080ed26572e0918e2617b4b21e3c4295b24117bfac3569c096c4
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1004673
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5400242
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1128545
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5515915
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1153480
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6354486
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1309615
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8045377
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1670819
+    warnings: ''
+- file: working_3.3mf
+  sha256: f17c369820ebefcf36ccb04c1ac6e5ee6edc6ddf8eb6c2ca29b18f51493b3097
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8603427
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1776117
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 9301483
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1913671
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10088778
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2076214
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5046908
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1060500
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1813833
+    warnings: ''
+- file: working_4.3mf
+  sha256: e94573cdc9c7caecaf5b45f54be6333564c15b4ffc0d130c77c5a309c5586e05
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 407878
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2295880
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 490731
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2797022
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 591520
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3187211
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 682027
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3660350
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 776369
+    warnings: ''
+- file: working_5.3mf
+  sha256: 5c9d4cd7801927ad11fe61970d3a9ce7c4c3b25e47f9ece01bfb39da9a3924f9
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4168823
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 879402
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4492154
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 941680
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5495169
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1145971
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1965946
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 441114
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2642155
+    warnings: ''
+- file: working_6.3mf
+  sha256: 0524797c4e11cf8af63fab61e4a766e83c77fa3a47f7b21ce91eee0f2f1efc0c
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 564686
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2918458
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 627824
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3606283
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 763692
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3741239
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 793324
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4502168
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 943178
+    warnings: ''
+- file: working_7.3mf
+  sha256: 445e4389404a901036c3476d0ba4347a2f8816f78ca89e098b823567dad12272
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4643061
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 978495
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5353426
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1123524
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2432324
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 523504
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2631541
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 576647
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3337907
+    warnings: ''
+- file: working_8.3mf
+  sha256: f7a03f00c753c6c5a450343942abd2fb443e79f5b2cbe3c1f51767d241e18d0f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 710286
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3529767
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 754846
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4257898
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 899614
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4584156
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 957524
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5193644
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1083673
+    warnings: ''
+- file: working_9.3mf
+  sha256: 85bb42dd50da13279d2e7dbcfc5eaad1921a37621cc77c91cf9d3fab1aafe2e9
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5594794
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1180386
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2441741
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 538767
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2904036
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 623110
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3525015
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 750106
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3896347
+    warnings: ''
+- file: working_10.3mf
+  sha256: 6198ca3cfe101aab1cd3e3a431dd2b549c4b5e874ada96dc95a5d59cd1d8d8f3
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 817665
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4385608
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 921153
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4662665
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 980929
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5403017
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1125993
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5942856
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1236910
+    warnings: ''
+- file: working_11.3mf
+  sha256: 20dbee566c3fa85a3d346887950984eb88c6144456939dab54f6a541a0b2a3ab
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2760080
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 593565
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3211958
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 690520
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3582258
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 760745
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4033045
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 856723
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4629341
+    warnings: ''
+- file: working_12.3mf
+  sha256: 31b1f9612b583ef0bd80eb040b81a8c7d724ff37eb9a623ce3f294a80a954063
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 967375
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5176056
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1085625
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5424269
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1132704
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6455976
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1338928
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2919700
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 625714
+    warnings: ''
+- file: working_13.3mf
+  sha256: 53fe2604112b646e9a53fb93608af2a019548ad556af99c155449594bab1256e
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3561278
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 750409
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3821722
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 808948
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4527035
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 954654
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4627163
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 973521
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5352040
+    warnings: ''
+- file: working_14.3mf
+  sha256: 5a1b596541b0883fb8cc8abf4d9d0cbc50238a7076ab87f142a90866c8e3aab7
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1128464
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5539381
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1155024
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6332899
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1314690
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3197360
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 685657
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3614534
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 772978
+    warnings: ''
+- file: working_15.3mf
+  sha256: 593acb4856d1c48c4f3f5875708918d0207fc6d8c28445eb67ad4b32fdf9fa7d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4071678
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 860790
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4473411
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 946366
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5051537
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1060231
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5588490
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1162855
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6046297
+    warnings: ''
+- file: working_16.3mf
+  sha256: 0138cb345a70ce767b821f4acc39eb31f67a7d34182b72fa00e75496ee4be198
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1254165
+    warnings: ''

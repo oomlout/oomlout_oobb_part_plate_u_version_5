@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric OOBB U-shaped mounting plates in the available width, height and depth combinations.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](3dpr_presentation.png)
+[![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -281,6 +281,20 @@ width: 13
 ## Parts
 
 Choose a U plate for the required opening and mounting arrangement. Mounting hardware is not specified by this catalogue.
+
+<!-- oobb-print-projects:start -->
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Plate U 13 Width 13 Height 3 Mm Depth | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->
 
 ## Assembly
 
